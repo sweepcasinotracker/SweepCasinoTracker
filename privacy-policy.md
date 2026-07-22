@@ -2,7 +2,7 @@
 ## Sweep Casino Tracker Chrome Extension
 
 **Last Updated:** July 21, 2026  
-**Version:** 1.1.0
+**Version:** 1.1.1
 
 ---
 
@@ -215,5 +215,5 @@ We may update this Privacy Policy occasionally. We'll update the "Last Updated" 
 ---
 
 **Last Updated:** July 21, 2026  
-**Version:** 1.1.0  
+**Version:** 1.1.1  
 **Sweep Casino Tracker** - Your private, local-first casino tracker.
