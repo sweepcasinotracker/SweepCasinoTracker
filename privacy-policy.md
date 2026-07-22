@@ -1,8 +1,8 @@
 # Privacy Policy
 ## Sweep Casino Tracker Chrome Extension
 
-**Last Updated:** June 14, 2026  
-**Version:** 1.2
+**Last Updated:** July 21, 2026  
+**Version:** 1.1.0
 
 ---
 
@@ -83,7 +83,7 @@ The Extension communicates with external services **ONLY** for:
 
 3. **Feedback Form (Optional Feature)**
    - When you submit bug reports or feedback
-   - Data goes to: great.foundation.2016@gmail.com
+   - Data goes to: help@sweepcasinotracker.com
    - Includes: form data, extension version, timestamp
    - Only when you explicitly submit
 
@@ -166,7 +166,7 @@ We may update this Privacy Policy occasionally. We'll update the "Last Updated" 
 ## 📞 Contact Us
 
 **Questions about your privacy?**
-- Email: great.foundation.2016@gmail.com
+- Email: help@sweepcasinotracker.com
 - Subject: "Privacy Question - Sweep Casino Tracker"
 
 ---
@@ -210,10 +210,10 @@ We may update this Privacy Policy occasionally. We'll update the "Last Updated" 
 - ✅ You have full control
 - ✅ You can delete everything anytime
 
-**Questions?** Email us at great.foundation.2016@gmail.com
+**Questions?** Email us at help@sweepcasinotracker.com
 
 ---
 
-**Last Updated:** June 14, 2026  
-**Version:** 1.1  
+**Last Updated:** July 21, 2026  
+**Version:** 1.1.0  
 **Sweep Casino Tracker** - Your private, local-first casino tracker.
