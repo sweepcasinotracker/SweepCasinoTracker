@@ -1,7 +1,7 @@
 # Privacy Policy
 ## Sweep Casino Tracker Chrome Extension
 
-**Last Updated:** July 21, 2026  
+**Last Updated:** September 3, 2026  
 **Version:** 1.1.1
 
 ---
@@ -184,15 +184,21 @@ We may update this Privacy Policy occasionally. We'll update the "Last Updated" 
    - We are not responsible for their privacy practices
    - Review their privacy policies
 
-3. **Google Drive:**
+3. **Affiliate / Referral Links:**
+   - The optional "Register" buttons in the Popular Casinos list open the developer's referral links in a new tab
+   - If you register through one, the developer may earn a referral bonus or commission from that casino, at no extra cost to you
+   - Referral tracking is performed entirely by the casino — the Extension receives no information about your registration or activity
+   - These links are optional; you can sign up directly on any casino's website instead
+
+4. **Google Drive:**
    - Your Google Drive data is governed by Google's Privacy Policy
    - We only access the specific file(s) we create in your Drive
 
-4. **Data Loss:**
+5. **Data Loss:**
    - We are not responsible for accidental data deletion
    - Use the Export or Drive Backup features to maintain your own backups
 
-5. **No Liability:**
+6. **No Liability:**
    - Extension provided "as is"
    - We are not liable for data loss or corruption
    - Use at your own risk
@@ -214,6 +220,6 @@ We may update this Privacy Policy occasionally. We'll update the "Last Updated" 
 
 ---
 
-**Last Updated:** July 21, 2026  
+**Last Updated:** September 3, 2026  
 **Version:** 1.1.1  
 **Sweep Casino Tracker** - Your private, local-first casino tracker.
